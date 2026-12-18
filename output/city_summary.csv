@@ -1,0 +1,37 @@
+﻿,Bogotá (TransMilenio),Rio de Janeiro (MOBI-Rio BRT),Brisbane (Brisbane Metro)
+Weekday analysed,2026-10-27,2026-06-03,2026-12-21
+Saturday analysed,2026-10-31,2026-06-06,2026-12-19
+Sunday analysed,2026-11-01,2026-06-07,2026-12-20
+Routes running on the weekday,126,30,2
+Weekday trips,19851,8703,730
+Weekday trips from frequency tables (%),0.0,100.0,0.0
+Weekday vehicle-km,434306,184451,10216
+Weekday bus-hours,21721,6625,344
+Most buses in service at once,1865,563,25
+Time of the most buses in service,18:10,18:30,07:25
+Morning peak window used for headways,06:30 to 08:30,06:00 to 08:00,06:25 to 08:25
+"Average buses in service, 11:00 to 14:00",896,198,21
+Peak-to-midday ratio,2.08,2.84,1.19
+"Median peak headway, busiest routes (min)",3.8,4.5,5.0
+Busiest routes used for headway,10,10,2
+Busiest station in the morning peak hour,Ricaurte,Gláucio Gil,Cultural Centre station
+Bus departures from it in that hour,376,192,48
+Weekday vehicle-km per bus needed at the peak,233,328,409
+Weekday bus-hours per bus needed at the peak,11.6,11.8,13.8
+Median scheduled speed (km/h),20.0,27.6,29.0
+"Speed, slowest quarter of trips below (km/h)",17.3,21.7,24.7
+"Speed, fastest quarter of trips above (km/h)",23.6,33.1,36.1
+First departure,04:00,00:00,04:32
+Last arrival,24:49,29:26,24:44
+"Hours of the day with departures, whole system (of 24)",21,24,21
+"Hours of the day with departures, median route (of 24)",18,18,21
+Routes with departures in all 24 hours,0,8,0
+Stops served on the weekday,771,341,37
+Stations served on the weekday,235,154,18
+Median distance between stops on a trip (km),1.55,1.4,1.01
+Saturday trips as % of weekday,79.8,56.6,69.3
+Sunday trips as % of weekday,48.3,45.2,66.6
+Saturday vehicle-km as % of weekday,77.8,57.3,69.4
+Sunday vehicle-km as % of weekday,42.8,44.8,66.8
+Sunday peak buses as % of weekday peak,28.7,31.8,48.0
+Weekday routes with no Sunday service,71,14,0

@@ -1,0 +1,14 @@
+﻿,Bogotá (TransMilenio),Rio de Janeiro (MOBI-Rio BRT),Brisbane (Brisbane Metro)
+Trip patterns whose shape fits their stops (%),99.2,100.0,100.0
+Stop-to-stop hops with a possible scheduled time (%),100.0,100.0,100.0
+"Weekday trips with a plausible speed, 5 to 60 km/h (%)",99.9,100.0,100.0
+Stops served that are not duplicated (%),100.0,100.0,100.0
+Days with service in the 60 days after download (%),23.3,100.0,100.0
+Feed quality score (0 to 100),84.5,100.0,100.0
+Trip patterns without a usable shape,359,0,0
+Hops with zero or impossible time,0,0,0
+Hops checked,682802,10052,44128
+Weekday trips with implausible speed,17,0,0
+Duplicated stops,0,0,0
+Last date with service in the feed,2026-12-31,2027-12-31,2027-02-16
+Feed end date stated in feed_info,20261231,20261231,20270216

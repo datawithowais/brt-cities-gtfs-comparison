@@ -1,0 +1,159 @@
+﻿city,system,route_id,route,route_name,trips,first_dep,last_arr,span_h,hours_with_service,peak_headway_min,median_km,median_speed_kmh,vehicle_km
+Bogotá,TransMilenio,13789,FZ63,F63 Pradera || Z63 Tibanica,348,04:15,22:19,18.07,18,1.75,24.57,16.34,8550.67
+Bogotá,TransMilenio,13833,ML82,M82 CLL134 KR 7 || L82  Portal 20 de Julio,311,04:00,24:03,20.05,19,3.75,39.02,14.21,12134.26
+Bogotá,TransMilenio,13779,D81,AV CL80 KR114,302,04:00,24:07,20.12,20,3.75,24.14,16.6,7291.5
+Bogotá,TransMilenio,13780,L81,Portal 20 de Julio,293,05:00,24:13,19.22,19,3.5,25.0,14.7,7323.65
+Bogotá,TransMilenio,12873,G12,P. Sur,282,04:30,23:53,19.39,20,4.0,26.91,27.25,7587.26
+Bogotá,TransMilenio,13840,B72,Toberín,277,04:30,23:59,19.49,20,2.75,29.66,26.07,8214.53
+Bogotá,TransMilenio,13179,MK86,M86 KR 7 CLL 107A || K86 Portal ElDorado,276,04:30,22:59,18.48,17,5.0,44.67,17.43,12329.26
+Bogotá,TransMilenio,11163,F23,P. Américas,266,04:45,23:45,19.01,20,7.0,14.48,16.67,3852.06
+Bogotá,TransMilenio,13264,E42,7 de Agosto,255,04:00,23:36,19.61,20,3.5,19.03,25.8,4852.68
+Bogotá,TransMilenio,13276,K43,P. ElDorado,255,04:00,23:49,19.82,20,3.75,23.83,24.03,6077.31
+Bogotá,TransMilenio,13824,H15,Portal Tunal,250,04:30,24:33,20.06,20,3.25,27.51,16.93,6876.79
+Bogotá,TransMilenio,12841,5,Portal Américas,246,04:30,24:36,20.11,20,4.0,13.71,16.21,3372.53
+Bogotá,TransMilenio,12874,B12,P. Norte,241,04:00,23:46,19.78,20,3.75,27.35,28.05,6591.82
+Bogotá,TransMilenio,13476,H72,P. Usme,241,05:30,23:58,18.47,19,5.75,29.41,25.85,7087.39
+Bogotá,TransMilenio,11712,J23,Aguas,240,04:00,23:40,19.67,20,4.0,14.64,17.06,3514.4
+Bogotá,TransMilenio,12558,H13,P. TUNAL,235,05:30,23:07,17.62,18,3.0,25.85,19.21,6074.21
+Bogotá,TransMilenio,12639,5,Av. Jiménez,235,04:00,23:54,19.9,20,5.0,13.61,17.1,3198.3
+Bogotá,TransMilenio,13498,H20,Portal Usme,233,04:30,23:15,18.76,19,2.75,26.1,17.02,6081.04
+Bogotá,TransMilenio,13265,S42,San Mateo,231,04:30,24:09,19.65,20,7.0,19.1,25.46,4411.79
+Bogotá,TransMilenio,13504,H83,Portal Usme,224,04:30,24:15,19.75,20,5.0,13.93,18.58,3120.71
+Bogotá,TransMilenio,13501,B75,Portal Norte,222,04:00,24:16,20.28,20,4.5,29.3,19.19,6504.58
+Bogotá,TransMilenio,11231,1,Universidades,221,04:30,23:21,18.86,20,4.0,10.67,26.69,2359.11
+Bogotá,TransMilenio,13494,C17,Portal Suba,220,04:00,21:17,17.29,17,3.62,30.69,22.18,6751.38
+Bogotá,TransMilenio,13272,K16,PElDorado,218,05:00,23:16,18.27,18,3.75,25.8,27.89,5623.87
+Bogotá,TransMilenio,13308,8,Terminal,216,04:30,24:38,20.15,20,5.5,21.19,17.13,4577.82
+Bogotá,TransMilenio,13828,3,Portal Tunal,216,04:30,24:28,19.97,20,5.0,13.15,15.03,2840.43
+Bogotá,TransMilenio,11747,4,Héroes,215,04:00,23:58,19.97,20,5.0,19.31,19.81,4151.87
+Bogotá,TransMilenio,13826,3,Corferias,213,04:00,23:58,19.97,20,5.0,14.36,16.57,3058.62
+Bogotá,TransMilenio,10073,C25,Portal Suba,212,04:30,22:56,18.44,19,3.0,25.09,21.89,5318.06
+Bogotá,TransMilenio,13545,H17,Portal Usme,212,04:30,21:17,16.78,17,4.5,30.63,22.76,6493.37
+Bogotá,TransMilenio,13309,A60,Calle 72,212,04:30,22:29,17.99,18,5.25,19.67,17.88,4170.24
+Bogotá,TransMilenio,11868,F32,Portal Américas,211,05:00,22:45,17.75,18,6.25,18.36,21.59,3872.98
+Bogotá,TransMilenio,13823,C15,Portal Suba,211,04:00,24:30,20.5,20,4.5,28.95,18.28,6108.16
+Bogotá,TransMilenio,13503,M83,Museo Nacional,211,04:30,23:39,19.15,20,3.5,14.46,18.46,3051.38
+Bogotá,TransMilenio,13171,1,Portal Eldorado,211,04:30,23:26,18.95,20,5.0,11.78,23.96,2485.83
+Bogotá,TransMilenio,11853,4,Portal Sur,210,04:30,24:13,19.73,20,6.0,19.02,21.43,3994.04
+Bogotá,TransMilenio,12984,MC84,M84 KR 7 CLL 72 || C84 Av. Suba K114 D,209,05:00,24:18,19.31,19,4.75,31.16,16.84,6512.3
+Bogotá,TransMilenio,12814,B13,Portal Norte,209,05:00,23:09,18.16,18,4.0,27.45,18.82,5736.19
+Bogotá,TransMilenio,13817,D22,Portal 80,209,04:30,23:48,19.3,20,4.33,23.88,27.3,4990.45
+Bogotá,TransMilenio,13547,H75,P.USME,208,04:30,24:11,19.68,20,3.5,28.42,18.97,5910.69
+Bogotá,TransMilenio,12462,K10,P. ELDORADO,207,04:00,23:33,19.56,20,3.5,17.72,24.16,3667.42
+Bogotá,TransMilenio,13818,G22,Portal Sur,207,05:00,23:48,18.8,19,4.75,23.35,24.06,4834.22
+Bogotá,TransMilenio,11856,7,Portal suba,205,04:30,24:49,20.32,21,6.0,11.42,20.45,2340.22
+Bogotá,TransMilenio,13829,D21,PORTAL 80,204,04:00,23:59,19.98,20,5.0,25.29,20.93,5158.6
+Bogotá,TransMilenio,13497,D20,Portal 80,203,05:00,23:15,18.25,18,4.5,26.59,17.78,5398.23
+Bogotá,TransMilenio,13273,E32,NQS Calle 75,203,04:00,21:46,17.77,18,4.75,18.91,22.7,3839.65
+Bogotá,TransMilenio,13790,B18,Terminal,202,04:00,24:01,20.03,20,4.75,25.92,21.16,5235.78
+Bogotá,TransMilenio,13830,H21,PORTAL TUNAL,202,04:30,23:55,19.43,20,5.25,24.55,21.35,4959.18
+Bogotá,TransMilenio,12818,J24,Universidades,201,04:30,23:44,19.24,20,3.5,15.3,17.92,3075.79
+Bogotá,TransMilenio,13300,C19,P.SUBA,200,04:30,23:34,19.07,19,5.0,32.56,19.37,6512.33
+Bogotá,TransMilenio,13271,B16,Terminal,197,05:30,23:13,17.72,18,5.0,26.79,30.61,5276.94
+Bogotá,TransMilenio,11627,7,Polo FINCOMERCIO,197,04:30,23:27,18.95,20,5.5,10.97,19.65,2161.84
+Bogotá,TransMilenio,13310,F60,Portal Américas,197,05:00,23:28,18.48,18,6.5,19.19,17.45,3780.52
+Bogotá,TransMilenio,13307,8,Guatoque,196,04:30,24:21,19.85,20,4.75,21.08,15.93,4131.07
+Bogotá,TransMilenio,13847,B28,Portal Norte,196,04:00,20:57,16.95,17,4.5,29.27,27.23,5737.45
+Bogotá,TransMilenio,13787,2,Museo Nacional,195,04:00,23:21,19.35,20,4.0,7.59,17.68,1479.31
+Bogotá,TransMilenio,10074,L25,Portal 20 de Julio,195,05:00,22:59,17.99,18,4.5,25.4,21.62,4952.67
+Bogotá,TransMilenio,13815,M47,Museo Nacional,194,04:30,23:33,19.06,20,3.5,14.17,20.01,2749.77
+Bogotá,TransMilenio,12819,B23,Alcalá,194,05:00,22:52,17.88,18,4.5,23.03,22.84,4468.05
+Bogotá,TransMilenio,13788,2,Portal 20 de Julio,193,04:30,23:25,18.92,20,7.0,6.92,13.72,1335.34
+Bogotá,TransMilenio,13305,6,Calle 72,192,04:30,23:40,19.18,20,4.5,8.68,18.77,1666.93
+Bogotá,TransMilenio,12030,L10,P. 20 DE JULIO,191,05:00,23:37,18.62,19,4.5,16.25,21.66,3103.06
+Bogotá,TransMilenio,13306,6,Portal 80,190,04:30,24:38,20.14,21,7.0,8.49,18.1,1612.23
+Bogotá,TransMilenio,13791,L18,PORTAL 20 DE JULIO,188,05:00,24:04,19.08,19,5.75,25.35,18.03,4766.32
+Bogotá,TransMilenio,13175,F19,P. Américas,187,04:30,23:26,18.95,19,4.0,31.67,18.58,5922.09
+Bogotá,TransMilenio,13241,L41,Bicentenario,187,04:30,21:33,17.06,18,3.25,15.13,22.56,2829.85
+Bogotá,TransMilenio,10075,B10,Portal Norte,187,04:30,22:06,17.6,18,3.0,17.5,25.61,3272.36
+Bogotá,TransMilenio,12878,K54,Portal Eldorado,185,04:30,23:53,19.39,20,4.5,23.71,21.81,4386.91
+Bogotá,TransMilenio,12933,B74,Portal Norte,183,06:00,23:10,17.17,17,6.75,17.29,22.31,3164.45
+Bogotá,TransMilenio,12815,F28,Portal Américas,183,05:00,21:23,16.4,16,7.0,29.13,22.55,5331.12
+Bogotá,TransMilenio,13313,D24,P. 80,181,04:30,23:39,19.15,20,8.0,14.96,17.43,2707.99
+Bogotá,TransMilenio,10076,D10,Portal 80,180,05:00,22:38,17.64,18,5.0,18.12,23.32,3261.92
+Bogotá,TransMilenio,12820,K23,Portal Eldorado,180,05:30,22:51,17.35,18,4.0,22.01,22.92,3962.16
+Bogotá,TransMilenio,13816,G47,Portal Sur,180,04:30,23:35,19.09,20,9.0,13.29,18.54,2391.87
+Bogotá,TransMilenio,13008,G11,Portal Sur,179,06:00,23:01,17.02,17,5.0,30.29,26.43,5421.92
+Bogotá,TransMilenio,13240,S41,San Mateo,177,05:00,21:37,16.63,17,8.0,15.26,22.89,2701.19
+Bogotá,TransMilenio,11725,F51,PORTAL AMÉRICAS,176,05:00,23:37,18.62,19,8.0,15.05,18.06,2648.16
+Bogotá,TransMilenio,13007,B11,Terminal,175,05:00,22:02,17.04,17,3.75,30.69,25.49,5371.0
+Bogotá,TransMilenio,12576,J74,Universidades,175,05:30,22:14,16.75,17,4.25,18.06,21.36,3161.11
+Bogotá,TransMilenio,13543,H54,Portal Usme,174,05:30,23:52,18.37,19,6.5,21.9,20.18,3810.96
+Bogotá,TransMilenio,11724,M51,Museo Nacional,171,04:30,23:43,19.22,20,4.0,15.34,17.28,2622.65
+Bogotá,TransMilenio,13268,B46,P Norte,144,04:00,21:04,17.07,12,3.5,31.86,27.71,4588.22
+Bogotá,TransMilenio,11907,G30,PORTAL SUR,133,04:30,21:03,16.55,12,3.75,27.02,24.75,3593.56
+Bogotá,TransMilenio,13027,K86,Aeropuerto ||  Portal ElDorado,125,04:10,21:19,17.16,18,10.0,5.95,17.85,743.59
+Bogotá,TransMilenio,13277,S43,San Mateo,125,13:00,23:56,10.95,11,,24.74,24.43,3092.37
+Bogotá,TransMilenio,12771,P85-M85,P85 AV 68 Calle 9 || M85 Museo Nacional,113,05:00,21:55,16.92,17,10.0,21.08,18.33,2381.49
+Bogotá,TransMilenio,11908,C30,PORTAL SUBA,109,05:00,20:59,15.98,11,5.0,27.24,23.86,2968.86
+Bogotá,TransMilenio,12644,H27,Portal Tunal,105,06:00,21:09,15.15,10,5.0,25.9,18.12,2719.24
+Bogotá,TransMilenio,12970,B27,Portal Norte,102,05:00,21:22,16.37,10,3.75,27.4,18.01,2794.39
+Bogotá,TransMilenio,13269,S46,San Mateo,98,15:00,21:03,6.05,6,,30.91,25.02,3029.64
+Bogotá,TransMilenio,13278,S43,San Mateo,97,04:30,13:56,9.43,10,7.5,24.88,26.65,2413.12
+Bogotá,TransMilenio,13267,S48,San Mateo,95,15:00,22:34,7.58,8,,15.23,18.93,1446.38
+Bogotá,TransMilenio,13173,Z61,Tibanica,89,15:00,22:15,7.26,7,,25.02,15.01,2226.56
+Bogotá,TransMilenio,13172,A61,Polo,88,04:30,11:19,6.82,7,3.75,25.02,15.68,2201.95
+Bogotá,TransMilenio,13266,E48,CAD,87,04:00,10:37,6.62,7,4.75,15.26,19.58,1327.43
+Bogotá,TransMilenio,12621,B26,Alcalá,79,04:30,10:03,5.55,6,6.25,27.58,23.64,2178.93
+Bogotá,TransMilenio,13819,G53,Portal Sur,65,15:30,21:16,5.78,6,,20.57,19.14,1337.07
+Bogotá,TransMilenio,13035,D55,Portal 80,62,15:00,20:44,5.73,6,,19.14,22.57,1186.54
+Bogotá,TransMilenio,13553,H76,Portal Usme,60,16:00,23:16,7.27,7,,18.42,18.19,1104.91
+Bogotá,TransMilenio,11875,F26,Portal Américas,58,15:00,21:28,6.48,6,,26.95,18.78,1563.38
+Bogotá,TransMilenio,13820,K53,P. ElDorado,58,05:00,09:47,4.8,5,5.0,20.25,19.92,1174.42
+Bogotá,TransMilenio,11453,J70,Aguas,56,05:30,09:55,4.42,5,3.0,21.91,25.65,1226.76
+Bogotá,TransMilenio,11914,C73,P.SUBA,53,16:00,23:15,7.25,7,,23.35,24.8,1237.59
+Bogotá,TransMilenio,13036,B55,Terminal,53,05:00,09:15,4.25,4,3.5,19.17,24.22,1016.2
+Bogotá,TransMilenio,12931,A52,Flores Temporal,53,05:00,09:28,4.47,4,4.0,20.81,19.9,1103.15
+Bogotá,TransMilenio,13314,G52,Portal Sur,51,16:00,20:50,4.83,5,,20.43,18.86,1041.94
+Bogotá,TransMilenio,13238,S45,San Mateo,49,05:00,21:40,16.68,10,10.0,4.47,21.06,219.24
+Bogotá,TransMilenio,13239,G45,Portal Sur,40,05:00,21:41,16.69,10,9.0,4.69,22.09,187.74
+Bogotá,TransMilenio,13270,S46,San Mateo,40,05:00,10:02,5.04,5,7.0,31.05,29.06,1242.13
+Bogotá,TransMilenio,11932,C50,P. Suba,36,16:30,20:47,4.28,5,,20.32,23.22,731.55
+Bogotá,TransMilenio,11272,B50,Calle 161,35,05:30,09:17,3.8,4,5.0,20.31,25.13,710.94
+Bogotá,TransMilenio,11913,J73,UNIVERSIDADES,35,05:30,10:00,4.51,5,5.75,23.12,24.02,809.15
+Bogotá,TransMilenio,13505,J76,Universidades,33,05:00,09:18,4.3,4,6.88,14.68,18.45,484.5
+Bogotá,TransMilenio,11876,B12,P. Norte,24,05:30,09:01,3.52,4,6.5,22.53,21.63,540.66
+Bogotá,TransMilenio,13167,F63,Pradera,16,04:00,23:33,19.56,4,,11.73,21.17,187.69
+Bogotá,TransMilenio,13168,Z63,Tibanica,15,21:50,24:49,2.99,4,,11.65,20.4,174.68
+Bogotá,TransMilenio,12070,J23,Aguas,12,05:30,08:23,2.88,3,13.0,9.78,15.44,117.32
+Bogotá,TransMilenio,11463,G12,G. Santander,9,05:04,07:56,2.87,3,15.0,22.33,26.27,201.0
+Bogotá,TransMilenio,10082,F23,Banderas,9,06:15,08:37,2.38,3,13.25,9.94,15.91,89.47
+Bogotá,TransMilenio,13180,MK86,M86 KR 7 CLL 107A || K86  Portal ElDorado,7,21:08,23:33,2.42,2,,39.69,25.0,277.81
+Bogotá,TransMilenio,13181,M86,KR 7 CLL 107A,6,22:10,23:41,1.53,2,,19.69,27.8,118.12
+Bogotá,TransMilenio,13832,M82,CLL134 KR 7,5,22:25,24:16,1.86,2,,19.43,19.68,97.15
+Bogotá,TransMilenio,13552,H75,P.USME,2,23:40,24:28,0.81,1,,28.42,50.52,56.83
+Bogotá,TransMilenio,13279,S43,San Mateo,2,23:45,24:24,0.65,2,,24.74,,49.48
+Bogotá,TransMilenio,12877,K54,Portal Eldorado,1,23:50,24:16,0.43,1,,23.71,54.72,23.71
+Bogotá,TransMilenio,13792,L18,PORTAL 20 DE JULIO,1,23:55,24:17,0.38,1,,25.35,,25.35
+Rio de Janeiro,MOBI-Rio BRT,20000221110,22,Terminal Alvorada - Terminal Jardim Oceânico,886,04:18,28:51,24.55,24,1.75,6.22,17.63,5514.77
+Rio de Janeiro,MOBI-Rio BRT,20000601110,60,Terminal Deodoro - Terminal Gentileza,607,04:00,28:16,24.28,24,3.0,25.22,33.25,15307.15
+Rio de Janeiro,MOBI-Rio BRT,20000171110,17,Campo Grande - Santa Cruz,450,04:00,27:49,23.82,24,4.5,16.05,17.07,7223.65
+Rio de Janeiro,MOBI-Rio BRT,20000421110,42,Galeão - Madureira,408,00:00,24:45,24.76,24,6.0,19.81,26.89,8506.17
+Rio de Janeiro,MOBI-Rio BRT,20000801110,80,Penha - Terminal Gentileza,408,04:00,28:31,24.52,24,4.5,11.39,22.07,4646.29
+Rio de Janeiro,MOBI-Rio BRT,20000101130,10,Santa Cruz - Terminal Alvorada,389,03:20,25:15,21.92,22,3.75,39.46,33.13,15189.72
+Rio de Janeiro,MOBI-Rio BRT,20000701110,70,Terminal Margaridas - Terminal Gentileza,354,00:00,24:31,24.53,24,5.0,17.6,27.56,6230.68
+Rio de Janeiro,MOBI-Rio BRT,20000531130,53,Terminal Sulacap - Terminal Alvorada,353,05:00,24:12,19.21,19,4.0,19.18,33.12,6814.51
+Rio de Janeiro,MOBI-Rio BRT,20000511110,51,Terminal Deodoro - Terminal Recreio,343,04:00,28:32,24.54,24,5.0,22.65,30.6,7795.06
+Rio de Janeiro,MOBI-Rio BRT,20000461130,46,Penha - Terminal Alvorada,339,04:04,24:40,20.61,20,5.0,28.87,24.16,9730.45
+Rio de Janeiro,MOBI-Rio BRT,20000351110,35,Terminal Madureira - Terminal Alvorada,334,00:00,24:57,24.96,24,6.0,19.82,19.23,6626.09
+Rio de Janeiro,MOBI-Rio BRT,20000611130,61,Terminal Deodoro - Terminal Gentileza,324,05:00,20:07,15.13,9,2.75,25.17,38.51,8171.63
+Rio de Janeiro,MOBI-Rio BRT,20000121130,12,Terminal Pingo d'Água - Terminal Alvorada,314,03:20,24:02,20.71,21,5.0,32.04,38.39,10001.14
+Rio de Janeiro,MOBI-Rio BRT,20000521110,52,Terminal Deodoro - Terminal Alvorada,310,04:04,23:55,19.85,16,4.0,24.96,29.77,7737.19
+Rio de Janeiro,MOBI-Rio BRT,20000901110,90,Terminal Fundão - Terminal Gentileza,298,04:06,24:32,20.44,21,7.0,10.34,24.54,3080.52
+Rio de Janeiro,MOBI-Rio BRT,20000501110,50,Terminal Jardim Oceânico - Terminal Centro Olímpico,272,04:01,25:20,21.32,21,8.0,14.02,21.35,3802.83
+Rio de Janeiro,MOBI-Rio BRT,20000251130,25,Terminal Mato Alto - Terminal Alvorada,271,03:20,22:48,19.48,20,6.0,24.97,27.51,6817.36
+Rio de Janeiro,MOBI-Rio BRT,20000141130,14,Santa Eugênia - Terminal Recreio,264,04:00,22:07,18.13,12,3.5,32.46,34.59,8568.99
+Rio de Janeiro,MOBI-Rio BRT,20000401130,40,Terminal Madureira - Terminal Alvorada,258,05:00,21:58,16.98,14,4.0,19.71,22.8,5085.36
+Rio de Janeiro,MOBI-Rio BRT,20000131130,13,Terminal Mato Alto - Terminal Alvorada,257,04:00,20:48,16.81,17,5.0,25.12,36.09,6440.75
+Rio de Janeiro,MOBI-Rio BRT,20000731130,73,Terminal Margaridas - Terminal Gentileza,214,05:00,20:10,15.17,9,4.0,17.55,29.69,3754.77
+Rio de Janeiro,MOBI-Rio BRT,20000181130,18,Pontal - Terminal Jardim Oceânico,208,04:10,21:47,17.63,13,5.0,21.43,28.78,4458.26
+Rio de Janeiro,MOBI-Rio BRT,20000411130,41,Terminal Madureira - Terminal Recreio,196,05:00,21:48,16.81,17,7.0,19.69,24.63,3859.46
+Rio de Janeiro,MOBI-Rio BRT,20000151130,15,Terminal Curral Falso - Terminal Alvorada,148,04:00,22:04,18.08,10,6.5,36.11,36.79,5343.82
+Rio de Janeiro,MOBI-Rio BRT,20000201130,20,Santa Cruz - Salvador Allende,114,14:08,24:01,9.9,10,,30.39,31.42,3481.43
+Rio de Janeiro,MOBI-Rio BRT,20000311140,31,Vicente de Carvalho - Terminal Alvorada,108,05:00,20:57,15.96,10,7.0,24.07,27.53,2599.73
+Rio de Janeiro,MOBI-Rio BRT,20000431130,43,Terminal Fundão - Santa Efigênia,100,05:00,21:04,16.07,10,10.0,23.74,22.62,2374.18
+Rio de Janeiro,MOBI-Rio BRT,20000191130,19,Terminal Pingo d'Água - Salvador Allende,88,04:00,21:42,17.71,11,15.0,23.4,34.18,2061.51
+Rio de Janeiro,MOBI-Rio BRT,20000111110,11,Santa Cruz - Terminal Alvorada,67,20:30,29:26,8.94,9,,39.43,33.45,2617.9
+Rio de Janeiro,MOBI-Rio BRT,20000161130,16,Magarça - Terminal Alvorada,21,05:00,08:45,3.76,4,15.0,29.01,38.04,609.25
+Brisbane,Brisbane Metro,M2-4,M2,RBWH - UQ Lakes via City,366,04:32,24:29,19.95,21,5.0,11.14,24.73,4075.33
+Brisbane,Brisbane Metro,M1-4,M1,Eight Mile Plains - City,364,04:38,24:44,20.1,21,5.0,16.87,36.07,6140.23
