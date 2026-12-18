@@ -3,12 +3,18 @@
 Every feed is a full network or a whole region, so each city needs a rule that keeps
 only its BRT service. The rule is a dictionary of route columns and accepted values.
 """
+import os
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-RAW = ROOT / "data" / "raw"
-# The Bogotá feed is read where the earlier single-city project keeps it.
-BOGOTA_FEED = ROOT.parent / "brt-gtfs-analysis" / "data" / "raw" / "GTFS_20261027.zip"
+# Where the downloaded feeds live. Set BRT_GTFS_DIR to keep them outside the repository
+# (for example on another drive); otherwise data/raw/ is used.
+RAW = Path(os.environ.get("BRT_GTFS_DIR", ROOT / "data" / "raw"))
+# The Bogotá feed is read where the earlier single-city project keeps it, unless a copy
+# is placed in the feed folder; BOGOTA_GTFS overrides both.
+_bogota_local = RAW / "GTFS_20261027.zip"
+BOGOTA_FEED = Path(os.environ.get("BOGOTA_GTFS", _bogota_local if _bogota_local.exists() else
+                                  ROOT.parent / "brt-gtfs-analysis" / "data" / "raw" / "GTFS_20261027.zip"))
 
 CITIES = [
     {

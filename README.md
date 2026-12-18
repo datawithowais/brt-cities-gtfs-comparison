@@ -54,7 +54,7 @@ pip install -r requirements.txt
 py -3 src/compare.py
 ```
 
-(`python src/compare.py` on systems where Python is on the path.) The feeds go in `data/raw/` with the names used in [`src/cities.py`](src/cities.py); they are not stored in this repository. The Bogotá feed path points to the folder of the earlier single-city project and can be changed there. The largest feed, South East Queensland, has a `stop_times.txt` of about 340 MB; it is read in chunks and the whole run takes one to two minutes on a laptop.
+(`python src/compare.py` on systems where Python is on the path.) The feeds go in `data/raw/` with the names used in [`src/cities.py`](src/cities.py); they are not stored in this repository. To keep them elsewhere, set the environment variable `BRT_GTFS_DIR` to that folder (and `BOGOTA_GTFS` to the Bogotá zip if it is not in the same folder). The largest feed, South East Queensland, has a `stop_times.txt` of about 340 MB; it is read in chunks and the whole run takes one to two minutes on a laptop.
 
 To add a city, add an entry to `src/cities.py` with the feed file, a route rule, the publisher and the licence.
 
