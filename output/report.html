@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Bus rapid transit around the world: what open timetables say</title>
-<meta name="description" content="Three BRT systems, Bogotá, Rio de Janeiro and Brisbane, compared from their open GTFS timetables with one method: fleet through the day, frequency, speed, hours of service, weekends and feed quality.">
+<title>Bus rapid transit around the world: what open schedules say</title>
+<meta name="description" content="Three BRT systems, Bogotá, Rio de Janeiro and Brisbane, compared from their open GTFS schedules with one method: fleet through the day, frequency, speed, hours of service, weekends and feed quality.">
 <meta property="og:type" content="article">
-<meta property="og:title" content="Bus rapid transit around the world: what open timetables say">
-<meta property="og:description" content="Bogotá, Rio de Janeiro and Brisbane compared from their published timetables with one method: how peaky the fleet is, how fast and frequent the buses are, what happens at weekends, and how good the feeds are.">
+<meta property="og:title" content="Bus rapid transit around the world: what open schedules say">
+<meta property="og:description" content="Bogotá, Rio de Janeiro and Brisbane compared from their published schedules with one method: how peaky the fleet is, how fast and frequent the buses are, what happens at weekends, and how good the feeds are.">
 <meta property="og:image" content="https://datawithowais.github.io/brt-cities-gtfs-comparison/output/charts/buses_in_service_share_of_peak.png">
 <meta property="og:url" content="https://datawithowais.github.io/brt-cities-gtfs-comparison/output/report.html">
 <meta name="author" content="Muhammad Owais">
@@ -32,10 +32,10 @@
 </head>
 <body>
 <main>
-<h1>Bus rapid transit around the world: what open timetables say</h1>
+<h1>Bus rapid transit around the world: what open schedules say</h1>
 <p class="meta">Muhammad Owais &middot; TransMilenio (Bogotá), MOBI-Rio BRT (Rio de Janeiro) and Brisbane Metro (Brisbane), compared from their open static GTFS feeds with one method</p>
 
-<p>A BRT system publishes its timetable as a GTFS feed so that journey planners can use it. The same file also describes the service the city has decided to run: how many buses it needs and when, how often they come, how fast they are scheduled to go and how much is kept at weekends. This report reads three feeds with the same code and the same definitions, so the differences come from the timetables and not from the method.</p>
+<p>A BRT system publishes its schedule as a GTFS feed so that journey planners can use it. The same file also describes the service the city has decided to run: how many buses it needs and when, how often they come, how fast they are scheduled to go and how much is kept at weekends. This report reads three feeds with the same code and the same definitions, so the differences come from the schedules and not from the method.</p>
 
 <h2>Five findings, and what a planner can take from each</h2>
 
@@ -52,20 +52,20 @@
 <em>Action:</em> withdrawing routes saves more than lowering frequency, but it forces riders on those routes to change buses or travel another way. Check Sunday demand on the withdrawn routes before deciding which of the two methods to use.</p>
 
 <p><strong>5. The feeds are clean inside; their dates are the weak point.</strong> Across 737,000 stop-to-stop hops no bus is scheduled to cover a distance in no time or faster than 100 km/h. Route shapes fit their stops on 99.2% of Bogotá's trip patterns and all of Rio's and Brisbane's, and only 17 of Bogotá's weekday trips have an implausible speed. The problems are in the calendars. The Bogotá feed in hand on 18 December 2026 schedules service only to 31 December 2026, which covers 23% of the next 60 days and brings its score down to 84.5, against 100 for Rio and Brisbane. Rio's score hides two weaknesses. Its feed says in one file that it ends on 31 December 2026 and in another that service runs to 31 December 2027, and the copy downloaded in December was last changed in June 2026. Rio also publishes every BRT trip as "a bus every so many minutes", so there are no fixed departure times to check punctuality against.<br>
-<em>Action:</em> publish the next feed before the current one runs out, keep the stated end date in line with the calendar, and publish fixed departure times wherever buses are dispatched to a timetable.</p>
+<em>Action:</em> publish the next feed before the current one runs out, keep the stated end date in line with the calendar, and publish fixed departure times wherever buses are dispatched to a schedule.</p>
 
 <h2>How to read these comparisons fairly</h2>
 <p><strong>Compare ratios, not totals.</strong> Brisbane Metro is two routes; Bogotá's trunk network is 126. Totals such as trips, buses or vehicle-km mostly measure size. Ratios such as peak to midday, weekend as a share of weekday, kilometres per peak bus and scheduled speed can be compared across systems of any size.</p>
 <p><strong>Compare like with like.</strong> Each feed covers a whole network or region, and the line between BRT and ordinary bus is drawn differently in each city. Bogotá includes dual services that leave the busway; Rio includes express and all-stop patterns on its corridors; Brisbane is limited to the Metro routes, although hundreds of other routes also use its busways. The Brisbane station figure is therefore far below the real number of buses at Cultural Centre. The rule used for each city is set out below.</p>
-<p><strong>Mind the date.</strong> The days analysed fall in October 2026 (Bogotá), June 2026 (Rio) and December 2026 (Brisbane). Brisbane's December falls in the school summer holidays; its feed shows the same 730-trip timetable on every regular Monday to Thursday from December into February, so the Metro timetable does not appear to change with school terms, but other cities' timetables might.</p>
-<p><strong>Timetables are plans.</strong> These figures describe the service each city scheduled and published, not what ran on the street, and they say nothing about how many people travelled. Scheduled speed in particular is often higher than the speed buses achieve.</p>
-<p class="note">All figures come from the published timetables. The tables below give every number used in the findings.</p>
+<p><strong>Mind the date.</strong> The days analysed fall in October 2026 (Bogotá), June 2026 (Rio) and December 2026 (Brisbane). Brisbane's December falls in the school summer holidays; its feed shows the same 730-trip schedule on every regular Monday to Thursday from December into February, so the Metro schedule does not appear to change with school terms, but other cities' schedules might.</p>
+<p><strong>Schedules are plans.</strong> These figures describe the service each city scheduled and published, not what ran on the street, and they say nothing about how many people travelled. Scheduled speed in particular is often higher than the speed buses achieve.</p>
+<p class="note">All figures come from the published schedules. The tables below give every number used in the findings.</p>
 
 
 <h2>The three systems on a typical day</h2>
 <h3>Size and fleet</h3>
 <div class="scroll"><table class="t"><thead><tr><th></th><th>Bogotá (TransMilenio)</th><th>Rio de Janeiro (MOBI-Rio BRT)</th><th>Brisbane (Brisbane Metro)</th></tr></thead><tbody><tr><td>Routes running on the weekday</td><td>126</td><td>30</td><td>2</td></tr><tr><td>Weekday trips</td><td>19,851</td><td>8,703</td><td>730</td></tr><tr><td>Weekday vehicle-km</td><td>434,306</td><td>184,451</td><td>10,216</td></tr><tr><td>Weekday bus-hours</td><td>21,721</td><td>6,625</td><td>344</td></tr><tr><td>Most buses in service at once</td><td>1,865</td><td>563</td><td>25</td></tr><tr><td>Time of the most buses in service</td><td>18:10</td><td>18:30</td><td>07:25</td></tr><tr><td>Average buses in service, 11:00 to 14:00</td><td>896</td><td>198</td><td>21</td></tr><tr><td>Peak-to-midday ratio</td><td>2.1</td><td>2.8</td><td>1.2</td></tr><tr><td>Weekday vehicle-km per bus needed at the peak</td><td>233</td><td>328</td><td>409</td></tr><tr><td>Weekday bus-hours per bus needed at the peak</td><td>11.6</td><td>11.8</td><td>13.8</td></tr></tbody></table></div>
-<p class="note">Buses in service means scheduled trips running at the same moment. It is the least number of buses the timetable needs on the road, before spares and time waiting at terminals. Vehicle-km per peak bus divides the day's scheduled kilometres by that peak number: it shows how hard the fleet bought for the peak is used across the day.</p>
+<p class="note">Buses in service means scheduled trips running at the same moment. It is the least number of buses the schedule needs on the road, before spares and time waiting at terminals. Vehicle-km per peak bus divides the day's scheduled kilometres by that peak number: it shows how hard the fleet bought for the peak is used across the day.</p>
 <h3>Frequency, speed and stops</h3>
 <div class="scroll"><table class="t"><thead><tr><th></th><th>Bogotá (TransMilenio)</th><th>Rio de Janeiro (MOBI-Rio BRT)</th><th>Brisbane (Brisbane Metro)</th></tr></thead><tbody><tr><td>Median peak headway, busiest routes (min)</td><td>3.8</td><td>4.5</td><td>5.0</td></tr><tr><td>Busiest routes used for headway</td><td>10</td><td>10</td><td>2</td></tr><tr><td>Morning peak window used for headways</td><td>06:30 to 08:30</td><td>06:00 to 08:00</td><td>06:25 to 08:25</td></tr><tr><td>Busiest station in the morning peak hour</td><td>Ricaurte</td><td>Gláucio Gil</td><td>Cultural Centre station</td></tr><tr><td>Bus departures from it in that hour</td><td>376</td><td>192</td><td>48</td></tr><tr><td>Median scheduled speed (km/h)</td><td>20.0</td><td>27.6</td><td>29.0</td></tr><tr><td>Speed, slowest quarter of trips below (km/h)</td><td>17.3</td><td>21.7</td><td>24.7</td></tr><tr><td>Speed, fastest quarter of trips above (km/h)</td><td>23.6</td><td>33.1</td><td>36.1</td></tr><tr><td>Stops served on the weekday</td><td>771</td><td>341</td><td>37</td></tr><tr><td>Stations served on the weekday</td><td>235</td><td>154</td><td>18</td></tr><tr><td>Median distance between stops on a trip (km)</td><td>1.6</td><td>1.4</td><td>1.0</td></tr></tbody></table></div>
 <p class="note">Headway is the gap between two buses of the same route leaving the same first stop. It is measured in each city's own morning peak (the two hours around the morning moment with most buses in service), on the routes with the most weekday trips. Busiest station counts every bus departure from the station, all routes and both directions, in the hour at the centre of that window.</p>
@@ -74,7 +74,7 @@
 <p class="note">Times after midnight are written past 24:00, as GTFS does: 24:49 is 00:49 the next morning. Hours with departures counts the hours of the clock in which at least one trip starts, so a system running all night scores 24.</p>
 <h3>Days analysed</h3>
 <div class="scroll"><table class="t"><thead><tr><th></th><th>Bogotá (TransMilenio)</th><th>Rio de Janeiro (MOBI-Rio BRT)</th><th>Brisbane (Brisbane Metro)</th></tr></thead><tbody><tr><td>Weekday analysed</td><td>2026-10-27</td><td>2026-06-03</td><td>2026-12-21</td></tr><tr><td>Saturday analysed</td><td>2026-10-31</td><td>2026-06-06</td><td>2026-12-19</td></tr><tr><td>Sunday analysed</td><td>2026-11-01</td><td>2026-06-07</td><td>2026-12-20</td></tr><tr><td>Weekday trips from frequency tables (%)</td><td>0.0</td><td>100.0</td><td>0.0</td></tr></tbody></table></div>
-<p class="note">For each kind of day, the date analysed is the first date with the timetable that runs most often in the 60 days after the feed starts. Holidays and one-off event days run less common timetables, so they are not picked. Some feeds give a bus every few minutes between two times instead of a fixed time for each trip; those are turned into one trip per departure, and the last row shows how much of each city's weekday comes from them.</p>
+<p class="note">For each kind of day, the date analysed is the first date with the schedule that runs most often in the 60 days after the feed starts. Holidays and one-off event days run less common schedules, so they are not picked. Some feeds give a bus every few minutes between two times instead of a fixed time for each trip; those are turned into one trip per departure, and the last row shows how much of each city's weekday comes from them.</p>
 
 <h2>Buses in service through a weekday, as a share of each city's peak</h2>
 <img src="charts/buses_in_service_share_of_peak.png" alt="Buses in service through a weekday as a percentage of each city's own peak, three cities">
@@ -106,7 +106,7 @@
 <p class="note"><a href="https://datosabiertos-transmilenio.hub.arcgis.com/">Bogotá feed</a> (<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>). <a href="https://dados.mobilidade.rio/gtfs/schedule">Rio de Janeiro feed</a> (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>). <a href="https://www.data.qld.gov.au/dataset/general-transit-feed-specification-gtfs-translink">Brisbane feed</a> (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>). Feeds were downloaded on the date shown and are not stored in the repository.</p>
 
 <footer>
-This is an independent analysis of published timetables. It describes the service each city planned and published, not actual operations or ridership. Code and method: Python and pandas, MIT licence. Derived tables and charts follow the licences of the feeds above. Generated 18 December 2026.
+This is an independent analysis of published schedules. It describes the service each city planned and published, not actual operations or ridership. Code and method: Python and pandas, MIT licence. Derived tables and charts follow the licences of the feeds above. Generated 18 December 2026.
 </footer>
 </main>
 </body>

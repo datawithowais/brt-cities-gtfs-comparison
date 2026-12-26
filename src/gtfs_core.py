@@ -6,7 +6,7 @@ feed goes through exactly the same steps. Two changes from that version:
     can say plainly which routes count as its BRT service;
   * trips defined in frequencies.txt ("a bus every N minutes between A and B")
     are expanded into individual trips, because some feeds publish their BRT
-    timetable that way.
+    schedule that way.
 """
 from __future__ import annotations
 
@@ -113,9 +113,9 @@ def trips_on(t: dict, day: date) -> int:
 
 def typical_days(t: dict, window_days: int = 60) -> dict[str, date]:
     """Pick a typical weekday, Saturday and Sunday in the first `window_days` after the feed
-    starts (or was published): for each kind of day, the timetable (counted in scheduled trips)
+    starts (or was published): for each kind of day, the schedule (counted in scheduled trips)
     that runs on the largest number of dates. Holidays and one-off event days are rarer than the
-    regular timetable, so they drop out. Ties go to the busier timetable, then the earliest date."""
+    regular schedule, so they drop out. Ties go to the busier schedule, then the earliest date."""
     start, end = feed_window(t)
     start = search_start(t)
     counts: dict[str, list[tuple[int, date]]] = {}
@@ -211,7 +211,7 @@ def day_trips(t: dict, templates: pd.DataFrame, day: date) -> pd.DataFrame:
 
 
 def buses_in_service(tt: pd.DataFrame, step: int = 300) -> pd.Series:
-    """Trips running at each moment of the day: the least number of buses the timetable needs
+    """Trips running at each moment of the day: the least number of buses the schedule needs
     on the road at that moment, before spares and time at the terminals."""
     grid = np.arange(0, 28 * 3600, step)
     starts = np.sort(tt["start"].dropna().values)

@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Bus rapid transit around the world: what open timetables say</title>
-<meta name="description" content="Three BRT systems, Bogotá, Rio de Janeiro and Brisbane, compared from their open GTFS timetables with one method: fleet through the day, frequency, speed, hours of service, weekends and feed quality.">
+<title>Bus rapid transit around the world: what open schedules say</title>
+<meta name="description" content="Three BRT systems, Bogotá, Rio de Janeiro and Brisbane, compared from their open GTFS schedules with one method: fleet through the day, frequency, speed, hours of service, weekends and feed quality.">
 <meta property="og:type" content="article">
-<meta property="og:title" content="Bus rapid transit around the world: what open timetables say">
-<meta property="og:description" content="Bogotá, Rio de Janeiro and Brisbane compared from their published timetables with one method: how peaky the fleet is, how fast and frequent the buses are, what happens at weekends, and how good the feeds are.">
+<meta property="og:title" content="Bus rapid transit around the world: what open schedules say">
+<meta property="og:description" content="Bogotá, Rio de Janeiro and Brisbane compared from their published schedules with one method: how peaky the fleet is, how fast and frequent the buses are, what happens at weekends, and how good the feeds are.">
 <meta property="og:image" content="https://datawithowais.github.io/brt-cities-gtfs-comparison/output/charts/buses_in_service_share_of_peak.png">
 <meta property="og:url" content="https://datawithowais.github.io/brt-cities-gtfs-comparison/output/report.html">
 <meta name="author" content="Muhammad Owais">
@@ -32,17 +32,17 @@
 </head>
 <body>
 <main>
-<h1>Bus rapid transit around the world: what open timetables say</h1>
+<h1>Bus rapid transit around the world: what open schedules say</h1>
 <p class="meta">Muhammad Owais &middot; TransMilenio (Bogotá), MOBI-Rio BRT (Rio de Janeiro) and Brisbane Metro (Brisbane), compared from their open static GTFS feeds with one method</p>
 
-<p>A BRT system publishes its timetable as a GTFS feed so that journey planners can use it. The same file also describes the service the city has decided to run: how many buses it needs and when, how often they come, how fast they are scheduled to go and how much is kept at weekends. This report reads three feeds with the same code and the same definitions, so the differences come from the timetables and not from the method.</p>
+<p>A BRT system publishes its schedule as a GTFS feed so that journey planners can use it. The same file also describes the service the city has decided to run: how many buses it needs and when, how often they come, how fast they are scheduled to go and how much is kept at weekends. This report reads three feeds with the same code and the same definitions, so the differences come from the schedules and not from the method.</p>
 
 <!--FINDINGS-->
 
 <h2>The three systems on a typical day</h2>
 <h3>Size and fleet</h3>
 <div class="scroll">{size}</div>
-<p class="note">Buses in service means scheduled trips running at the same moment. It is the least number of buses the timetable needs on the road, before spares and time waiting at terminals. Vehicle-km per peak bus divides the day's scheduled kilometres by that peak number: it shows how hard the fleet bought for the peak is used across the day.</p>
+<p class="note">Buses in service means scheduled trips running at the same moment. It is the least number of buses the schedule needs on the road, before spares and time waiting at terminals. Vehicle-km per peak bus divides the day's scheduled kilometres by that peak number: it shows how hard the fleet bought for the peak is used across the day.</p>
 <h3>Frequency, speed and stops</h3>
 <div class="scroll">{freq}</div>
 <p class="note">Headway is the gap between two buses of the same route leaving the same first stop. It is measured in each city's own morning peak (the two hours around the morning moment with most buses in service), on the routes with the most weekday trips. Busiest station counts every bus departure from the station, all routes and both directions, in the hour at the centre of that window.</p>
@@ -51,7 +51,7 @@
 <p class="note">Times after midnight are written past 24:00, as GTFS does: 24:49 is 00:49 the next morning. Hours with departures counts the hours of the clock in which at least one trip starts, so a system running all night scores 24.</p>
 <h3>Days analysed</h3>
 <div class="scroll">{days}</div>
-<p class="note">For each kind of day, the date analysed is the first date with the timetable that runs most often in the 60 days after the feed starts. Holidays and one-off event days run less common timetables, so they are not picked. Some feeds give a bus every few minutes between two times instead of a fixed time for each trip; those are turned into one trip per departure, and the last row shows how much of each city's weekday comes from them.</p>
+<p class="note">For each kind of day, the date analysed is the first date with the schedule that runs most often in the 60 days after the feed starts. Holidays and one-off event days run less common schedules, so they are not picked. Some feeds give a bus every few minutes between two times instead of a fixed time for each trip; those are turned into one trip per departure, and the last row shows how much of each city's weekday comes from them.</p>
 
 <h2>Buses in service through a weekday, as a share of each city's peak</h2>
 <img src="{c_share}" alt="Buses in service through a weekday as a percentage of each city's own peak, three cities">
@@ -83,7 +83,7 @@
 <p class="note">{src_links} Feeds were downloaded on the date shown and are not stored in the repository.</p>
 
 <footer>
-This is an independent analysis of published timetables. It describes the service each city planned and published, not actual operations or ridership. Code and method: Python and pandas, MIT licence. Derived tables and charts follow the licences of the feeds above. Generated {generated}.
+This is an independent analysis of published schedules. It describes the service each city planned and published, not actual operations or ridership. Code and method: Python and pandas, MIT licence. Derived tables and charts follow the licences of the feeds above. Generated {generated}.
 </footer>
 </main>
 </body>
